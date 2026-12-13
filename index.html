@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohammad Shadab — aspiring computer science student, Python and C++ developer, and hackathon participant.">
+  <meta name="theme-color" content="#090909">
+  <title>Mohammad Shadab | AI Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Shadab home">MSI</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i data-lucide="menu"></i>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link nav-contact">Let's talk <i data-lucide="arrow-up-right"></i></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow">OPEN TO LEARNING</div>
+        <h1>MOHAMMAD<br>SHADAB</h1>
+        <p class="student-label">ASPIRING COMPUTER SCIENCE STUDENT</p>
+        <div class="role-line"><span class="role-prefix">I'M AN</span> <span id="roleText">AI ENGINEER IN PROGRESS</span><span class="cursor">|</span></div>
+        <p class="hero-description">I build with Python and C++, strengthen my problem-solving skills, and turn ideas into practical solutions.</p>
+        <div class="hero-meta">
+          <span><i data-lucide="map-pin"></i> Pune, India</span>
+          <span><i data-lucide="graduation-cap"></i> B.Tech Student</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="photo-frame">
+          <div class="photo-glow"></div>
+          <img src="assets/profile.png" alt="Portrait of Mohammad Shadab" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+          <div class="photo-placeholder"><i data-lucide="user-round"></i><span>ADD YOUR PHOTO</span><small>assets/profile.png</small></div>
+        </div>
+        <span class="visual-index">01 / 05</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><i data-lucide="arrow-down"></i></a>
+    </section>
+
+    <section class="intro-strip">
+      <div class="strip-track"><span>LEARN</span><span>BUILD</span><span>EXPERIMENT</span><span>IMPROVE</span><span>LEARN</span><span>BUILD</span><span>EXPERIMENT</span><span>IMPROVE</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal"><span class="section-number">01 / ABOUT</span><h2>Curiosity into<br><em>capability.</em></h2></div>
+      <div class="about-content reveal">
+        <p class="about-lead">I'm Mohammad Shadab, a B.Tech student at <strong>Dr. D.Y. Patil School of Science and Technology</strong>, focused on growing into an AI Engineer.</p>
+        <p>My current focus is Python development and understanding how intelligent systems work. I enjoy transforming complex data into practical solutions through consistent practice, experimentation, and project-building.</p>
+        <p>I have participated in multiple hackathons, working with teams to understand real-world challenges, develop ideas, and build problem-solving solutions under time constraints.</p>
+        <div class="about-note"><i data-lucide="quote"></i><span>Learn by building. Improve by experimenting. Create with purpose.</span></div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal"><span class="section-number">02 / TOOLKIT</span><h2>Skills I'm<br><em>developing.</em></h2><p class="heading-note">A growing toolkit — built through coursework, practice, and hands-on exploration.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><div class="skill-top"><i data-lucide="terminal"></i><span>01</span></div><h3>Python Development</h3><p>Building programming fundamentals and practical problem-solving skills with Python.</p><div class="skill-tags"><span>Python</span><span>Logic</span><span>Problem Solving</span></div></article>
+        <article class="skill-card reveal"><div class="skill-top"><i data-lucide="code-2"></i><span>02</span></div><h3>C++ Development</h3><p>Building a strong foundation in C++ through programming practice and problem-solving.</p><div class="skill-tags"><span>C++</span><span>OOP — Learning</span><span>Problem Solving</span></div></article>
+        <article class="skill-card reveal"><div class="skill-top"><i data-lucide="code-xml"></i><span>03</span></div><h3>Programming</h3><p>Strengthening core computer science concepts through coding and practice.</p><div class="skill-tags"><span>C</span><span>C++</span><span>DSA — Learning</span></div></article>
+        <article class="skill-card reveal"><div class="skill-top"><i data-lucide="network"></i><span>04</span></div><h3>Technical Foundations</h3><p>Learning how systems communicate and how software solutions are designed.</p><div class="skill-tags"><span>Networking</span><span>Problem Analysis</span><span>Teamwork</span></div></article>
+      </div>
+      <p class="small-disclaimer">Skill labels describe current learning areas, not verified proficiency levels. Update them as your experience grows.</p>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal"><span class="section-number">03 / SELECTED WORK</span><h2>Ideas taking<br><em>shape.</em></h2><p class="heading-note">A selection of academic and collaborative work. Add repository links and screenshots when ready.</p></div>
+      <div class="project-list">
+        <article class="project-card reveal">
+          <div class="project-art art-visitor"><div class="art-window"><div class="window-dots"><b></b><b></b><b></b></div><div class="mock-title">VISITOR LOG <span>● LIVE</span></div><div class="mock-row"><i></i><span>Visitor entry</span><b>09:42 AM</b></div><div class="mock-row"><i></i><span>Meeting</span><b>10:15 AM</b></div><div class="mock-row"><i></i><span>Exit recorded</span><b>11:08 AM</b></div><div class="mock-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+          <div class="project-info"><div class="project-meta"><span>01 / SYSTEM DESIGN</span><span>ACADEMIC PROJECT</span></div><h3>Visitor Entry Management System</h3><p>A concept for recording visitor details, visit purpose, entry and exit times, and providing administrators with useful visitor-activity insights.</p><div class="project-tags"><span>System Design</span><span>Admin Dashboard</span><span>Data Management</span></div><a class="text-link" href="#contact">Discuss this project <i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art art-code"><div class="code-window"><div class="window-dots"><b></b><b></b><b></b></div><pre><span class="code-purple">def</span> <span class="code-yellow">turn_ideas_into_solutions</span>(idea):
+    <span class="code-purple">while</span> idea:
+        learn()
+        experiment()
+        build()
+        idea = improve(idea)
+    <span class="code-purple">return</span> <span class="code-green">"Keep building."</span></pre></div></div>
+          <div class="project-info"><div class="project-meta"><span>02 / DEVELOPMENT</span><span>ONGOING LEARNING</span></div><h3>Python & Programming Practice</h3><p>A growing collection of coding exercises and small experiments focused on strengthening programming fundamentals and logical thinking.</p><div class="project-tags"><span>Python</span><span>Programming</span><span>Continuous Learning</span></div><a class="text-link" href="#contact">Connect with me <i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art art-code"><div class="code-window"><div class="window-dots"><b></b><b></b><b></b></div><pre><span class="code-purple">//</span> <span class="code-yellow">DECACORE</span>
+<span class="code-green">// Explore the project repository</span>
+GitHub: Mohammad Shadab</pre></div></div>
+          <div class="project-info"><div class="project-meta"><span>03 / GITHUB REPOSITORY</span><span>PROJECT</span></div><h3>Decacore</h3><p>Explore the project source code and repository details on GitHub.</p><div class="project-tags"><span>GitHub</span><span>Repository</span></div><a class="text-link" href="https://github.com/mohammadshadab9111/Decacore" target="_blank" rel="noopener noreferrer">View Decacore repository <i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="contact-bg"></div>
+      <div class="section-number reveal">04 / CONTACT</div>
+      <div class="contact-main reveal"><p>HAVE AN IDEA OR WANT TO COLLABORATE?</p><h2>Let's build<br><em>something smart.</em></h2><a class="button button-primary" href="https://wa.me/917798453786?text=Hi%20Mohammad%20Shadab%2C%20I%20visited%20your%20portfolio%20and%20would%20love%20to%20connect!" target="_blank" rel="noopener noreferrer">Say hello <i data-lucide="arrow-up-right"></i></a></div>
+      <div class="contact-details reveal"><a href="mailto:mohammadshadab9111@gmail.com"><i data-lucide="mail"></i> mohammadshadab9111@gmail.com</a><a href="tel:+917798453786"><i data-lucide="phone"></i> +91 7798453786</a></div>
+      <div class="contact-bottom reveal"><span>MOHAMMAD SHADAB © <span id="year"></span></span><div class="social-links"><a href="https://github.com/mohammadshadab9111/Decacore" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository" title="Decacore on GitHub"><i data-lucide="github"></i></a><a href="https://www.linkedin.com/in/mohammad-shadab-sheikh-35091b2a6/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i data-lucide="linkedin"></i></a><a href="mailto:mohammadshadab9111@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a></div><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
